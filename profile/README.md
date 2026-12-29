@@ -2,6 +2,8 @@ AcckCloud（acck.io）是一家 2024 年成立的国人 VPS 商家，主打低�
 
 这篇会覆盖三部分内容：各机房在售套餐的完整价格、已公开的实测数据（三网延迟、路由走向、解锁范围、性能），以及只写在服务协议里的退款和限制条款。
 
+<img width="2505" height="1234" alt="image" src="https://github.com/user-attachments/assets/0f3238e2-be80-41e4-9e0f-e23a6eefca9d" />
+
 > **选购速览**：只是想低成本解锁流媒体、跑个代理出口，选日本 JPLite-One（3C 特供，¥7.30/月）或香港 NHKLite-One（¥8.88/月）就够了，月付试水。需要大陆访问速度更快，看香港 HKCM 系列（¥24.99 起）。👉 [查看 AcckCloud 当前全部套餐与库存](https://acck.io/register?aff_code=617f7753-934a-48dd-9a81-67931feea0e1)
 
 ## 这家的背景和风险，先讲清楚
